@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swh-validation-claim-audit"
+version = "0.1.0"
+description = "Offline audit of documented software-heritage-identifier claims"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+[project.scripts]
+swh-validation-claim-audit = "swh_validation_claim_audit.audit:main"
+
+[tool.setuptools.packages.find]
+include = ["swh_validation_claim_audit*"]
